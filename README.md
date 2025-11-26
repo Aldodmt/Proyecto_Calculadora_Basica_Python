@@ -11,14 +11,16 @@ La calculadora permite hacer las siguientes operaciones:
 -Multiplicacion
 -Division
 
-# Estructura del proyecto
+## Estructura del proyecto
 
+```
 Calculadora_simple(borrador)
 |
 ├─ src/
 |   ├─main.py
 |   ├─operaciones.py
 └─ README.md
+```
 
 # Como ejercutar el proyecto
 1. Clonar repositorio
